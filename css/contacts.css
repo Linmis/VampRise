@@ -1,0 +1,339 @@
+:root {
+  --bg-dark: #000000;
+  --header-purple-base: #774972; /* Основной цвет */
+  --text-white: #ffffff;
+  --accent-red: #A30E2B;
+  --text-muted: #DFBBDA;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: #ffffff;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+
+    /* Навигация */
+    header {
+      background-color: rgba(119, 73, 114, 0.55);
+      padding: 12px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 10px;
+      margin-right: 30px;
+      margin-left: 30px;
+      margin-top: 30px;   
+    }
+
+    .logo {
+      font-size: 48px;
+      font-weight: 1000;
+      letter-spacing: 1px;
+      margin-left: 13px;
+    }
+    .logo span { color: #A30E2B; }
+
+nav a {
+  color: #DFBBDA;
+  text-decoration: none;
+  margin-left: 16px;
+  font-size: 26px;
+}
+
+nav a:hover{ color:#A30E2B; }
+
+/* Страница контактов */
+.contacts-page {
+  display: flex;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Фон с замком и луной */
+.contacts-page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 879px;
+  width: 550px;
+  height: 100%;
+  /* Замените на свой путь к картинке */
+  background-image: url('../img/cont.jpg'); 
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+
+/* Затемнение поверх фона, чтобы текст читался */
+.contacts-page::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Левая панель */
+.contacts-sidebar {
+  flex: 0 0 320px;
+  padding: 40px 24px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.section-title {
+  font-size: 40px;
+  text-transform: lowercase;
+  margin-bottom: 32px;
+  margin-left: 80px;
+  color: #DFBBDA;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-left: 75px;
+  padding: 10px;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  display: inline-block;
+  fill: var(--accent-red);
+}
+
+.contact-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-label {
+  font-size: 24px;
+  color: #DFBBDA;
+  margin-bottom: 4px;
+}
+
+.contact-value {
+  font-size: 20px;
+  color: #DFBBDA;
+}
+
+/* Форма */
+.contact-form-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 2;
+}
+
+.contact-form {
+  width: 100%;
+  max-width: 480px;
+  background-color: #6f345c8e;
+  padding: 32px;
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.form-title {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 24px;
+  text-transform: lowercase;
+  color: #DFBBDA;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: var(--text-main);
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: var(--text-main);
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  background-color: #A30E2B;
+  color: #DFBBDA;
+  border: none;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-submit:hover {
+  background-color: #A30E2B;
+}
+
+/* Иконки (SVG inline) */
+.icon-email {
+  background-image: url('../img/email.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 56px;
+  height: 56px;
+}
+
+.icon-phone {
+  background-image: url('../img/phone.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 56px;
+  height: 56px;
+}
+
+.icon-vk {
+  background-image: url(../img/vk.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 56px;
+  height: 56px;
+}
+
+/* Адаптив: мобильные экраны */
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .main-nav a {
+    margin-left: 0;
+    margin-bottom: 12px;
+  }
+
+  .contacts-page {
+    flex-direction: column;
+  }
+
+  .contacts-sidebar {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    padding: 24px;
+  }
+
+  .contact-form-wrapper {
+    padding: 16px;
+  }
+
+  .contact-form {
+    max-width: 100%;
+  }
+}
+
+/* Адаптив: планшеты (включая 1024×768) */
+@media (max-width: 1024px) {
+  /* Шапка */
+  header {
+    padding: 12px 24px;           /* Уменьшаем боковые отступы */
+    margin-right: 20px;
+    margin-left: 20px;
+  }
+
+  .logo {
+    font-size: 36px;             /* Чуть уменьшаем логотип */
+    letter-spacing: 0.5px;
+  }
+
+  nav a {
+    font-size: 20px;             /* Уменьшаем ссылки в меню */
+    margin-left: 12px;
+  }
+
+  /* Страница контактов */
+  .contacts-page {
+    flex-direction: column;      /* На планшетах — колонка: сначала сайдбар, потом форма */
+  }
+
+  .contacts-sidebar {
+    flex: 0 0 auto;              /* Не растягиваем сайдбар */
+    width: 100%;                 /* На всю ширину */
+    max-width: 100%;
+    padding: 32px 20px;
+    margin-bottom: 24px;         /* Отступ между сайдбаром и формой */
+  }
+
+  .section-title {
+    font-size: 32px;             /* Чуть уменьшаем заголовок */
+    margin-left: 20px;           /* Убираем большой отступ слева */
+    margin-bottom: 24px;
+  }
+
+  .contact-item {
+    margin-left: 20px;           /* Убираем большой отступ слева */
+    padding: 8px 0;
+  }
+
+  /* Форма */
+  .contact-form-wrapper {
+    padding: 20px;
+  }
+
+  .contact-form {
+    max-width: 100%;             /* На всю ширину контейнера */
+    padding: 24px;               /* Чуть уменьшаем внутренние отступы */
+  }
+
+  .form-title {
+    font-size: 32px;             /* Чуть уменьшаем заголовок формы */
+  }
+
+  /* Поля формы */
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .btn-submit {
+    font-size: 18px;
+    padding: 12px;
+  }
+
+  /* Иконки */
+  .icon-email,
+  .icon-phone,
+  .icon-vk {
+    width: 48px;                 /* Чуть уменьшаем иконки */
+    height: 48px;
+  }
+}
+

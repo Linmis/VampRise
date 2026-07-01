@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VampRise — Контакты</title>
+  <!-- Подключаем стили -->
+  <link rel="stylesheet" href="css/contacts.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Vamp<span>Rise</span></div>
+    <nav>
+      <a href="index.html">главная</a>
+      <a href="about.html">о нас</a>
+      <a href="catalog.html">каталог</a>
+      <a href="countries.html">страны</a>
+      <a href="contacts.html">контакты</a>
+    </nav> 
+  </header>
+
+  <main class="contacts-page">
+    <!-- Левая панель с контактами -->
+    <aside class="contacts-sidebar">
+      <h2 class="section-title">контакты</h2>
+
+      <div class="contact-item">
+        <span class="icon icon-email"></span>
+        <div class="contact-text">
+          <span class="contact-label">email</span>
+          <span class="contact-value">hello@vamprise.ru</span>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <span class="icon icon-phone"></span>
+        <div class="contact-text">
+          <span class="contact-label">телефон</span>
+          <span class="contact-value">+7(999)123-45-67</span>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <span class="icon icon-vk"></span>
+        <div class="contact-text">
+          <span class="contact-label">вконтакте</span>
+          <span class="contact-value">@vamprise_store</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Форма обратной связи -->
+    <div class="contact-form-wrapper">
+      <form class="contact-form" id="contactForm">
+        <h3 class="form-title">напишите нам</h3>
+        <input type="text" name="name" placeholder="Ваше имя" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <textarea name="message" rows="5" placeholder="Сообщение" required></textarea>
+        <button type="submit" class="btn-submit">отправить</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/contacts.js"></script>
+</body>
+</html>
